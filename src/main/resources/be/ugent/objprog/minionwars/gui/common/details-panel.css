@@ -1,0 +1,82 @@
+/* CSS voor PowerPanel voor MinionTypePanel, en ook voor
+  MinionPanel (omwille van de prenten en kleuren voor de eigenschappen). */
+
+.details-panel {
+    -fx-border-color: lightgrey;
+    -fx-border-width: 1;
+    -fx-border-radius: 2;
+    -fx-padding: 5 10;
+    -fx-spacing: 5;
+    -fx-background-color: white;
+}
+
+.details-panel.selected {
+    -fx-background-color: #7bacac;
+}
+
+.details-panel Label.name {
+    -fx-font-size: 20;
+    -fx-max-height: infinity;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-max-width: 156;
+}
+
+PowerPanel.details-panel Label.name {
+    -fx-alignment: top-left;
+    -fx-text-alignment: left;
+}
+
+MinionPanel {
+    -fx-padding: 5 10;
+    -fx-spacing: 5;
+}
+
+MinionPanel Label.name {
+    -fx-max-width: 134;
+    -fx-max-height: infinity;
+}
+
+MinionPanel Label {
+    -fx-font-size: 16;
+}
+
+.properties Label {
+    -fx-font-weight: bold;
+    -fx-font-size: 16;
+
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: left center;
+    -fx-background-size: 18;
+    -fx-padding: 0 0 0 22; /* linkerkant omwille van het symbool */
+}
+
+MinionPanel .properties {
+    -fx-text-alignment: right;
+    /*-fx-pref-width: 60px;*/
+}
+
+Label.coin {
+    -fx-text-fill: #ffb900;
+    -fx-background-image: url(../../images/icons/coin-FFB900.png);
+}
+
+Label.attack {
+    -fx-text-fill: #d60000;
+    -fx-background-image: url(../../images/icons/attack-D60000.png);
+}
+
+Label.defence {
+    -fx-text-fill: #d60000;
+    -fx-background-image: url(../../images/icons/health-D60000.png);
+}
+
+Label.duration {
+    -fx-text-fill: #0073FF;
+    -fx-background-image: url(../../images/icons/duration-0073FF.png);
+}
+
+Label.range {
+    -fx-text-fill: #119533;
+    -fx-background-image: url(../../images/icons/range-119533.png);
+}

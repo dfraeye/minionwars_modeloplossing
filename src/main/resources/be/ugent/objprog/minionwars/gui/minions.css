@@ -1,0 +1,85 @@
+/* CSS voor de afbeeldingen van minions, terreinend en krachten */
+
+/* MINIONS
+   ======= */
+
+/* de !important zorgt ervoor dat de terrein-achtergronden verdwijnen op tegels als er een minion op staat */
+
+.minion-archer {
+    -fx-background-image: url("../images/minions/archer.png") !important;
+}
+
+.minion-axe {
+    -fx-background-image: url("../images/minions/axe.png") !important;
+}
+
+.minion-catapult {
+    -fx-background-image: url("../images/minions/catapult.png") !important;
+}
+
+.minion-cavalry {
+    -fx-background-image: url("../images/minions/cavalry.png") !important;
+}
+
+.minion-heavy-cavalry {
+    -fx-background-image: url("../images/minions/heavy-cavalry.png") !important;
+}
+
+.minion-militia {
+    -fx-background-image: url("../images/minions/militia.png") !important;
+}
+
+.minion-mounted-archer {
+    -fx-background-image: url("../images/minions/mounted-archer.png") !important;
+}
+
+.minion-scout {
+    -fx-background-image: url("../images/minions/scout.png") !important;
+}
+
+.minion-spear {
+    -fx-background-image: url("../images/minions/spear.png") !important;
+}
+
+.minion-sword {
+    -fx-background-image: url("../images/minions/sword.png") !important;
+}
+
+.minion-trebuchet {
+    -fx-background-image: url("../images/minions/trebuchet.png") !important;
+}
+
+/* TERREIN
+   ======= */
+
+.water {
+    -fx-background-image: url("../images/tiles/water.png"); /* absoluut path lijkt niet te werken */
+}
+
+.dirt {
+    -fx-background-image: url("../images/tiles/dirt.png");
+}
+
+.forest {
+    -fx-background-image: url("../images/tiles/forest.png");
+}
+
+.mountains {
+    -fx-background-image: url("../images/tiles/mountains.png");
+}
+
+/* KRACHTEN
+   ======== */
+
+.fireball {
+    -fx-background-image: url("../images/powers/fireball.png");
+}
+
+.heal {
+    -fx-background-image: url("../images/powers/healing.png");
+}
+
+.lightning {
+    -fx-background-image: url("../images/powers/lightning.png");
+}
+

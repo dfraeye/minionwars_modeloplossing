@@ -1,0 +1,16 @@
+MainPanel {
+    -fx-pref-width: 1280;
+    -fx-pref-height: 720;
+}
+
+MainPanel ScrollPane .viewport {
+    -fx-background-color: black;
+}
+
+/* De afbeeldingen van minions bevinden zich in minions.css.
+   De rest van de CSS is verdeeld over menu-panel.css en board.css. */
+
+
+
+
+

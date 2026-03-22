@@ -1,0 +1,142 @@
+/* CSS voor de menupanelen. */
+
+/* ALGEMEEN
+   ======== */
+
+.menu-panel {
+    -fx-min-width: 320;
+    -fx-max-width: 320;
+    -fx-spacing: 5;
+    -fx-padding: 10;
+    -fx-background-color: white;
+}
+
+.menu-panel > HBox {
+    -fx-alignment: center;
+}
+
+.menu-panel > HBox Button {
+    -fx-font-weight: bold;
+    -fx-font-size: 18;
+}
+
+.menu-panel > HBox ToggleButton {
+    -fx-font-weight: bold;
+    -fx-font-size: 18;
+}
+
+.toggle-button:selected {
+    -fx-base: #444444;
+}
+
+Label.name {
+    -fx-max-width: infinity; /* Nodig opdat de labels de ganse breedte zouden kunnen vullen. En dan moet HGrow nog ingesteld worden in Java ook. */
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+/* HOOFDING
+    ======== */
+
+.menu-header {
+    -fx-max-width: infinity;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: darkgrey;
+}
+
+.menu-header Label.name {
+    -fx-font-size: 24;
+    -fx-alignment: center;
+}
+
+.menu-header Label.info {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-alignment: center-right;
+    -fx-max-height: infinity; /* Om de ganse hoogte te kunnen vullen van de header */
+
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: left center;
+    -fx-background-size: 20;
+    -fx-padding: 0 10 0 25; /* linkerkant omwille van het symbool */
+}
+
+MinionTypeMenuHeader.menu-header Label.info {
+    -fx-text-fill: #ffb900;
+    -fx-background-image: url(../../images/icons/coin-FFB900.png);
+}
+
+GameMenuHeader.menu-header Label.info {
+    -fx-text-fill: #0073ff;
+    -fx-background-image: url(../../images/icons/minions-0073FF.png);
+}
+
+/* INHOUD
+   ====== */
+/* Zie ook details-panel.css voor PowerPanel, MinionTypePanel en MinionPanel. */
+
+.image-pane {
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+    -fx-image-rendering: optimizeSpeed; /* does not help */
+}
+
+TerrainPanel {
+    -fx-padding: 5 10;
+    -fx-spacing: 5;
+}
+
+TerrainPanel Label {
+    -fx-font-size: 20;
+    -fx-max-height: infinity;
+    -fx-alignment: center;
+}
+
+.effects HBox {
+    -fx-max-width: infinity;
+    -fx-spacing: 5;
+    -fx-padding: 5 10;
+}
+
+.effects Label {
+    -fx-font-size: 15;
+    /*-fx-font-weight: bold;*/
+}
+
+.effects Label.right-label {
+    -fx-alignment: center-right;
+    -fx-max-width: infinity;
+}
+
+TabPane {
+    -fx-max-width: infinite;
+}
+
+.tab-content-area {
+    -fx-background-color: white;
+    -fx-alignment: center;
+    -fx-font-size: 15;
+    -fx-font-color: blue;
+}
+
+.tab-content-area VBox {
+    -fx-alignment: top-center;
+    -fx-padding: 20 10 10 10;
+    -fx-spacing: 10;
+}
+
+.tab-content-area HBox {
+    -fx-alignment: center;
+    -fx-spacing: 5;
+}
+
+.tab-content-area CheckBox, .tab-content-area Label {
+    -fx-alignment: center-left;
+    -fx-max-width: infinity;
+}
+
+.tab-content-area Label {
+    -fx-wrap-text: true;
+}
+

@@ -1,0 +1,65 @@
+Board {
+    -fx-padding: 15;
+    -fx-background-color: black;
+    -fx-max-width: infinity;
+    -fx-max-height: infinity;
+}
+
+.hex-tile {
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Randen en overlays */
+.hex-tile Polygon {
+    -fx-fill: transparent;
+    -fx-stroke-type: inside;
+    -fx-stroke: black;
+    -fx-stroke-width: 3;
+    -fx-stroke-line-cap: round;
+}
+
+.hex-tile Polygon.overlay-home {
+    -fx-fill: rgba(255, 255, 0, 0.5);
+}
+
+.hex-tile Polygon.overlay-attack {
+    -fx-fill: rgba(255, 0, 255, 0.5);
+}
+
+.hex-tile Polygon.overlay-move {
+    -fx-fill: rgba(0, 255, 0, 0.5);
+}
+
+.hex-tile Polygon.overlay-power {
+    -fx-fill: rgba(0, 0, 225, 0.5);
+}
+
+/* Toon geen 'home' overlay op minions */
+.hex-tile.minion Polygon.overlay-home {
+    -fx-fill: transparent;
+}
+
+.hex-tile Polygon.hover {
+    -fx-stroke: red;
+}
+
+.hex-tile Polygon.hover.active {
+    -fx-stroke: green;
+}
+
+.hex-tile Polygon.hover.active.enemy {
+    -fx-stroke: green !important;
+}
+
+.hex-tile Polygon.selected {
+    -fx-stroke: cyan !important;
+    -fx-stroke-width: 4 !important;
+}
+
+.hex-tile Polygon.enemy {
+    -fx-stroke: #ff0010 !important;
+    -fx-stroke-width: 4 !important;
+}
+

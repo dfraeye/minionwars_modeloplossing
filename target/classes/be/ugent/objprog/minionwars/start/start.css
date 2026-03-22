@@ -1,0 +1,78 @@
+.dialog-panel {
+
+    -fx-pref-width: 512;
+    -fx-pref-height: 400;
+
+    -fx-background-size: 512 512;
+    -fx-background-position: left center;
+    -fx-background-repeat: no-repeat;
+
+    /* voor alle kinderen */
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+}
+
+StartPanel {
+    -fx-background-image: url("../images/splash.jpg");
+}
+
+GameOverPanel {
+    -fx-background-image: url("../images/end.jpg");
+}
+
+StartPanel GridPane > Label, GameOverPanel Label {
+    -fx-text-fill: white;
+    -fx-effect: dropshadow( gaussian , rgba(0, 0, 0, 0.5) , 5, 0.5 , 1 , 1 );
+}
+
+GameOverPanel Label {
+    -fx-font-size: 26;
+}
+
+.dialog-panel .bottom-box {
+    -fx-padding: 10 20;
+    -fx-alignment: center;
+}
+
+.dialog-panel .bottom-box Button {
+    -fx-text-fill: white;
+
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: white;
+    -fx-border-width: 2;
+
+    -fx-padding: 10 20;
+}
+
+.dialog-panel .bottom-box Button:armed {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+}
+
+.dialog-panel .center-box {
+    -fx-alignment: center;
+    -fx-fill-height: false;
+
+    -fx-text-fill: black;
+}
+
+StartPanel .center-box GridPane {
+    -fx-hgap: 10;
+    -fx-vgap: 5;
+}
+
+StartPanel .center-box GridPane > Label {
+    -fx-padding: 0 0 18 0; /* schuif lichtjes naar boven */
+}
+
+.field-with-error Label {
+    -fx-text-fill: red; /* Onzichtbaar als er geen fout is */
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.field-with-error.error TextField {
+    -fx-border-color: red;
+    -fx-border-insets: -1;
+}
